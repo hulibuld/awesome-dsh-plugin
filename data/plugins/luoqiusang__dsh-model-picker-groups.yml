@@ -1,0 +1,6 @@
+url: https://github.com/luoqiusang/dsh-model-picker-groups
+name: luoqiusang/dsh-model-picker-groups
+category: ui
+description:
+  en: "Groups the DSH composer model picker by provider with collapsible sections, an always-on search box and a favourites group keyed by route ID and model ID, replacing only the conversation.input.model slot."
+  zh: "把 DSH 输入框的模型选择器按供应商分组并可折叠，常驻搜索框，顶部收藏组按「路由 ID + 模型 ID」保存并跨会话保留；只替换 conversation.input.model 槽位。"
